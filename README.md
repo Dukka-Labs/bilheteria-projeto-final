@@ -36,8 +36,6 @@ curl -X POST localhost:3000/reservas -H 'Content-Type: application/json' \
 
 ## Preencham (avaliado no vídeo)
 
-**Link do vídeo:** COLOCAR_O_LINK_AQUI
-
 ### Integrantes
 
 | Nome | Usuário do GitHub | Parte principal |
